@@ -185,9 +185,11 @@ details p{color:var(--soft);margin:0 0 24px;padding-right:40px}
 @media(max-width:860px){.phead{grid-template-columns:1fr}}
 
 /* treatments page */
-.chips{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:88px;z-index:5;padding:12px 0;background:var(--bg)}
-.chips button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "General Sans",sans-serif;cursor:pointer;transition:border-color .2s,background .2s}.chips button:hover,.chips button.on{border-color:var(--ink)}
+.chips{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;position:sticky;top:78px;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);transition:top .45s var(--ease)}.chips::-webkit-scrollbar{display:none}
+body:has(.top.hide) .chips{top:0}
+.chips button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:54px;padding:0 14px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:var(--soft);font:500 15px "General Sans",sans-serif;white-space:nowrap;cursor:pointer;transition:color .2s,border-color .2s}.chips button .ic{width:18px;height:18px}.chips button:hover{color:var(--ink)}.chips button.on{color:var(--rose);border-bottom-color:var(--rose)}
 .cat{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);padding-block:clamp(48px,6vw,88px);border-top:1px solid var(--line)}
+.cat{scroll-margin-top:54px}.cat:first-child{border-top:0}
 .cat .side{position:sticky;top:160px;align-self:start}
 .cat .side .ph{aspect-ratio:4/4.4;border-radius:999px 999px var(--r) var(--r);overflow:hidden;margin-top:24px}
 .cat .side p{color:var(--soft)}.cat .side h2{font-size:clamp(32px,3.2vw,46px);overflow-wrap:normal;hyphens:auto}
@@ -487,10 +489,10 @@ const H=[["Maandag",""],["Dinsdag",""],["Woensdag",""],["Donderdag",""],["Vrijda
 // Alleen echte reviews met toestemming, bv. {s:5,q:"Tekst",n:"Voornaam",b:"Brazilian wax"}
 const REVIEWS=[];
 const CATS=[
- {id:"wax",t:"Waxbehandelingen",d:"Waxen met huidvriendelijke hars op lage temperatuur, afgerond met kalmerende verzorging.",img:"glad",alt:"Vrouw in badjas in een lichte badkamer"},
- {id:"intiem",t:"Intieme verzorging",d:"Gespecialiseerde zorg voor de gevoelige huid van de intieme zone, tijdens en na het waxen.",img:"nazorg",alt:"Vrouw verzorgt haar huid met crème"},
- {id:"huid",t:"Huidverbetering",d:"Gerichte trajecten tegen verkleuring, pigmentatie, puistjes en irritatie.",img:"serum",alt:"Vrouw brengt serum aan met een pipet"},
- {id:"extra",t:"Aanvullende behandelingen",d:"Kleine extra’s en persoonlijk advies om je resultaat thuis vast te houden.",img:"ritueel",alt:"Verzorgingsproducten, kaars en orchideeën"}];
+ {id:"wax",ico:"sparkle",t:"Waxbehandelingen",d:"Waxen met huidvriendelijke hars op lage temperatuur, afgerond met kalmerende verzorging.",img:"glad",alt:"Vrouw in badjas in een lichte badkamer"},
+ {id:"intiem",ico:"flower-lotus",t:"Intieme verzorging",d:"Gespecialiseerde zorg voor de gevoelige huid van de intieme zone, tijdens en na het waxen.",img:"nazorg",alt:"Vrouw verzorgt haar huid met crème"},
+ {id:"huid",ico:"drop",t:"Huidverbetering",d:"Gerichte trajecten tegen verkleuring, pigmentatie, puistjes en irritatie.",img:"serum",alt:"Vrouw brengt serum aan met een pipet"},
+ {id:"extra",ico:"leaf",t:"Aanvullende behandelingen",d:"Kleine extra’s en persoonlijk advies om je resultaat thuis vast te houden.",img:"ritueel",alt:"Verzorgingsproducten, kaars en orchideeën"}];
 const T=[
  {c:"wax",n:"Bikinilijn wax",d:"Strak en verzorgd langs de lijn van je bikini.",i:"Huid reinigen, waxen met warme hars en afronden met een kalmerende olie.",v:["Weken glad","Zacht voor de gevoelige huid","Advies voor thuis"],m:30,p:35,pop:1},
  {c:"wax",n:"Brazilian wax",d:"De intieme zone glad, met een smal strookje of driehoekje naar keuze.",i:"Voorbereiden van de huid, waxen in kleine delen en verzorgen met een verkoelende lotion.",v:["Langdurig resultaat","Haar groeit fijner terug","Minder irritatie dan scheren"],m:45,p:45,pop:1},
@@ -533,10 +535,13 @@ $("bento").innerHTML=CATS.map((c,k)=>`<a class="tile ${"abcd"[k]}" href="#behand
 
 $("popular").innerHTML=T.filter(t=>t.pop).map(t=>`<div class="mi" data-rv><h3>${esc(t.n)}</h3><span class="pr">${eur(t.p)}</span><p>${esc(t.d)}</p><div class="row"><span>${ic("clock")} ${min(t.m)}</span><a class="link" data-book href="${esc(C.treatwell)}" target="_blank" rel="noopener">Boek deze behandeling ${ic("arrow-up-right")}</a></div></div>`).join("");
 
-$("chips").innerHTML=CATS.map(c=>`<button type="button" data-cat="${c.id}">${esc(c.t)}</button>`).join("");
+$("chips").innerHTML=CATS.map(c=>`<button type="button" data-cat="${c.id}">${ic(c.ico)}${esc(c.t)}</button>`).join("");
 $("cats").innerHTML=CATS.map(c=>`<section class="cat" id="cat-${c.id}"><div class="side"><h2 style="margin:0 0 .3em">${esc(c.t)}</h2><p>${esc(c.d)}</p><div class="ph"><img src="img/${c.img}.webp" alt="${esc(c.alt)}" loading="lazy"></div></div><div>${T.filter(t=>t.c===c.id).map(t=>`<article class="tr"><h3>${esc(t.n)}</h3><span class="price">${eur(t.p)}</span><p class="desc">${esc(t.d)}</p><p class="inh"><b>Wat het inhoudt:</b> ${esc(t.i)}</p><ul aria-label="Voordelen">${t.v.map(v=>`<li>${ic("check")}${esc(v)}</li>`).join("")}</ul><div class="foot"><span class="dur">${ic("clock")} ${min(t.m)}</span>${book("Boek deze behandeling "+ic("arrow-up-right"))}</div></article>`).join("")}</div></section>`).join("");
 const toCat=id=>{const el=$("cat-"+id);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)toCat(b.dataset.cat)});
+// active tab follows scroll and stays visible in the scrollable row
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const ch=$("chips");ch.querySelectorAll("button").forEach(b=>{const on="cat-"+b.dataset.cat===e.target.id;b.classList.toggle("on",on);if(on)ch.scrollTo({left:b.offsetLeft-16,behavior:"smooth"})})}),{rootMargin:"-150px 0px -60% 0px"});
+document.querySelectorAll(".cat").forEach(c=>spy.observe(c));
 let pendingCat=null;document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a)pendingCat=a.dataset.go});
 
 const portrait=()=>`<div class="portrait"><div>${ic("flower-lotus")}Portretfoto volgt</div></div>`;
