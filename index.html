@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moekie's Cookiecare Salon · Waxsalon Rotterdam</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Moekie's Cookiecare Salon in Rotterdam: waxsalon voor vrouwen en specialist in intieme huidverzorging. Minder ingegroeide haartjes, irritatie en pigmentatie. Boek direct via Treatwell.">
+<meta name="theme-color" content="#fbf6f1">
+<meta property="og:title" content="Moekie's Cookiecare Salon · Waxsalon Rotterdam">
+<meta property="og:description" content="Waxbehandelingen en intieme huidverzorging voor vrouwen in Rotterdam. Jouw huid verdient de beste verzorging.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23a14f45'/%3E%3Ctext x='20' y='28' font-family='Georgia' font-size='22' text-anchor='middle' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Moekie's Cookiecare Salon","description":"Waxsalon voor vrouwen en specialist in intieme huidverzorging in Rotterdam.","address":{"@type":"PostalAddress","streetAddress":"Straatnaam 00","postalCode":"3000 AA","addressLocality":"Rotterdam","addressCountry":"NL"},"telephone":"+31 10 000 0000","email":"info@moekiescookiecare.nl","url":"https://www.moekiescookiecare.nl","image":"img/og.jpg","areaServed":"Rotterdam"}</script>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,401&f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+/* Moekie's Cookiecare Salon (Funnelbricks redesign)
+   Look: brand palette kept (cream, blush, champagne, cocoa, rose for booking), real photography in arched frames.
+   Shape rule: images = arch (top fully round) or 24px; cards = 20px; buttons/chips = pill. Type: Boska display + General Sans text. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fbf6f1,#1a1311);--ink:light-dark(#35231e,#f4e8df);--soft:light-dark(#6c5249,#c9b3a6);
+  --blush:light-dark(#f5e3dd,#2c1f1b);--blush2:light-dark(#ebcbc1,#553a33);--champ:light-dark(#efe1cd,#362a20);
+  --gold:light-dark(#b38c55,#d9b67e);--rose:light-dark(#a14f45,#e59d8f);--onrose:light-dark(#fff,#1a1311);
+  --card:light-dark(#fffaf6,#241a16);--line:light-dark(#ead8cb,#3b2b25);--cocoa:#2e1e19;--cream:#fbf3ea;
+  --pad:clamp(20px,4.5vw,88px);--r:20px;--ease:cubic-bezier(.16,1,.3,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "General Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Boska,Georgia,serif;font-weight:500;line-height:1.06;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .45em;overflow-wrap:anywhere}
+h1{font-size:clamp(44px,6vw,92px)}h2{font-size:clamp(34px,4.2vw,60px)}h3{font-size:clamp(23px,1.9vw,28px);line-height:1.15}
+h1 em,h2 em{font-style:italic;color:var(--rose);padding-bottom:.06em}
+p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:block}
+.wrap{width:calc(100% - 2*var(--pad));margin-inline:auto}
+.band{padding-block:clamp(64px,9vw,140px)}
+.lede{font-size:clamp(18px,1.4vw,21px);color:var(--soft)}.muted{color:var(--soft)}.note{font-size:14px;color:var(--soft)}
+.ic{width:1.15em;height:1.15em;fill:currentColor;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--cocoa);color:var(--cream);text-decoration:none;font:500 16px "General Sans",sans-serif;border:0;cursor:pointer;white-space:nowrap;transition:transform .35s var(--ease),background .25s,box-shadow .35s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -16px #2e1e1999}.btn:active{transform:translateY(0) scale(.98)}
+.btn .ic{transition:transform .35s var(--ease)}.btn:hover .ic{transform:translateX(3px)}
+.btn.rose{background:var(--rose);color:var(--onrose)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--blush2)}.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn:not(.rose):not(.ghost){background:var(--cream);color:var(--cocoa)}}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:underline;text-decoration-color:var(--blush2);text-underline-offset:6px;text-decoration-thickness:1.5px}.link:hover{text-decoration-color:var(--rose)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.arch{border-radius:999px 999px var(--r) var(--r);overflow:hidden}.arch img,.ph img{width:100%;height:100%;object-fit:cover}
+.view{display:none}.view.on{display:block;animation:fade .6s var(--ease)}@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}[data-rv].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-rv]{opacity:1;transform:none}}
+
+/* nav: transparent at top, blurred bar after scroll, hides while scrolling down */
+.top{position:fixed;inset:0 0 auto;z-index:30;transition:transform .45s var(--ease),background .3s,box-shadow .3s}
+.top .in{display:flex;align-items:center;gap:22px;height:78px}
+.top.solid{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 1px 0 var(--line)}
+.top.hide{transform:translateY(-100%)}
+.logo{text-decoration:none;margin-right:auto;line-height:1}.logo b{display:block;font:500 29px/1 Boska,Georgia,serif;letter-spacing:-.02em}.logo small{display:block;margin-top:4px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{padding:10px 14px;text-decoration:none;font-size:15.5px;border-radius:999px;transition:background .2s}.nav a:hover{background:color-mix(in srgb,var(--blush2) 45%,transparent)}.nav a.cur{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;place-items:center}
+.burger .ic{width:22px;height:22px}
+@media(max-width:1080px){.nav{display:none;position:absolute;left:12px;right:12px;top:84px;flex-direction:column;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px;box-shadow:0 30px 60px -30px #2e1e1966}.nav.open{display:flex}.nav a{padding:15px 16px;font-size:19px}.burger{display:grid}}
+@media(max-width:520px){.logo small{display:none}.top .book{display:none}}
+.mbar{display:none}
+@media(max-width:760px){.mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:29;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}.mbar .btn{flex:1;min-height:54px;font-size:17px}body{padding-bottom:80px}}
+main{padding-top:78px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,96px);align-items:center;min-height:calc(100dvh - 78px);padding-block:clamp(28px,4vw,56px)}
+.hero h1{margin-bottom:.32em}.hero .lede{max-width:34ch;margin-bottom:34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;justify-self:end;width:min(100%,560px);aspect-ratio:4/5.1}
+.hero-art .arch{position:absolute;inset:0 0 0 12%;box-shadow:0 40px 80px -50px #5a3a3399}
+.hero-art .bubble{position:absolute;left:0;bottom:9%;width:34%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--bg)}
+.hero-art .bubble img{width:100%;height:100%;object-fit:cover}
+.hero-art .ring{position:absolute;right:-4%;top:-3%;width:30%;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--gold);opacity:.55}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.4em);animation:up 1s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + .1s)}
+@keyframes up{to{opacity:1;transform:none}}
+.hero-copy>p,.hero-copy>.cta{opacity:0;animation:up 1s var(--ease) .55s forwards;transform:translateY(14px)}.hero-copy>.cta{animation-delay:.7s}
+.hero-art{opacity:0;animation:up 1.2s var(--ease) .25s forwards;transform:translateY(20px)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0;gap:36px}.hero-art{justify-self:center;width:min(100%,440px)}}
+
+/* usp strip */
+.usp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}
+.usp div{padding:28px 26px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:start}.usp div+div{border-left:1px solid var(--line)}
+.usp .ic{grid-row:span 2;width:30px;height:30px;color:var(--rose);margin-top:2px}.usp b{font-weight:600;font-size:16.5px}.usp span{font-size:15px;color:var(--soft);line-height:1.5}
+@media(max-width:980px){.usp{grid-template-columns:repeat(2,minmax(0,1fr))}.usp div:nth-child(3){border-left:0}.usp div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:520px){.usp{grid-template-columns:1fr}.usp div+div{border-left:0;border-top:1px solid var(--line)}.usp div{padding:22px 4px}}
+
+/* intro split */
+.intro{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(36px,7vw,130px);align-items:center}
+.intro .ph{aspect-ratio:4/4.6;border-radius:var(--r);overflow:hidden;position:relative}
+.intro .ph::after{content:"";position:absolute;inset:14px;border:1px solid #fff8;border-radius:calc(var(--r) - 8px);pointer-events:none}
+.sig{font:italic 400 clamp(22px,2vw,28px)/1.3 Boska,Georgia,serif;color:var(--rose);margin:28px 0}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.intro .ph{aspect-ratio:4/3.4}}
+
+/* category bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(240px,auto);gap:16px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;text-decoration:none;color:#fff;display:flex;align-items:flex-end;isolation:isolate;min-height:300px}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#2e1e1900 25%,#2e1e1940 50%,#2e1e19e6)}
+.tile h3,.tile p{text-shadow:0 1px 14px #2e1e1966}
+.tile:hover img{transform:scale(1.05)}
+.tile .t{padding:clamp(20px,2.4vw,34px);display:grid;gap:6px;width:100%}
+.tile h3{margin:0;font-size:clamp(26px,2.4vw,36px)}.tile p{margin:0;color:#f6e9e1;font-size:15.5px;max-width:42ch}
+.tile .go{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;margin-top:6px}
+.tile.a{grid-column:span 4;grid-row:span 2}.tile.b{grid-column:span 2;grid-row:span 2}.tile.c{grid-column:span 3}.tile.d{grid-column:span 3}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:clamp(28px,3.5vw,48px)}.sec-head h2{margin:0;max-width:16ch}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}.tile.a{grid-column:1/-1;grid-row:auto;min-height:380px}.tile.b,.tile.c,.tile.d{grid-column:span 1;grid-row:auto}.tile.d{grid-column:1/-1}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.tile.a,.tile.b,.tile.c,.tile.d{grid-column:auto;min-height:280px}}
+
+/* price menu */
+.menuwrap{background:var(--blush)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,90px)}
+.mi{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:26px 0;border-bottom:1px solid var(--blush2);text-decoration:none;align-items:baseline}
+.mi h3{margin:0;font-size:clamp(23px,2vw,30px)}.mi .pr{font:500 clamp(23px,2vw,30px)/1 Boska,Georgia,serif;white-space:nowrap}
+.mi p{grid-column:1/-1;margin:0;color:var(--soft);font-size:15.5px}
+.mi .row{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;font-size:14.5px;color:var(--soft)}
+.mi .row .link{color:var(--ink)}
+@media(max-width:760px){.menu{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,36px);counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
+.step{position:relative}
+.step .n{width:56px;height:56px;border-radius:50%;background:var(--bg);border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--rose);margin-bottom:22px;position:relative}
+.step .n .ic{width:24px;height:24px}
+.step h3{margin-bottom:.3em}.step p{color:var(--soft);font-size:15.5px;margin:0}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps::before{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* hygiene full-bleed */
+.full{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;background:var(--champ);border-radius:calc(var(--r) + 8px);margin:0 10px;overflow:hidden}
+.full>img{width:100%;height:100%;object-fit:cover;min-height:clamp(420px,62vh,640px);order:2}
+.full .card{padding:clamp(32px,5vw,96px) var(--pad);align-self:center}
+.full .card ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.full .card li{display:flex;gap:12px;align-items:flex-start}.full .card li .ic{color:var(--rose);margin-top:4px}
+@media(max-width:860px){.full{grid-template-columns:1fr}.full>img{order:0;min-height:0;height:300px}}
+
+/* team teaser */
+.team2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(32px,5vw,90px);align-items:center}
+@media(max-width:860px){.team2{grid-template-columns:1fr}}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.person{display:flex;flex-direction:column;gap:16px}
+.portrait{aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);background:linear-gradient(160deg,var(--blush),var(--champ));display:grid;place-items:center;text-align:center;color:var(--soft);font-size:14px;padding:20px}
+.portrait .ic{display:block;margin:0 auto 10px;width:44px;height:44px;color:var(--rose);opacity:.6}
+.person h3{margin:0}.role{color:var(--rose);font-weight:500;margin:0}
+.person dl{margin:0;display:grid;gap:6px;font-size:15.5px}.person dt{font-weight:600}.person dd{margin:0 0 6px;color:var(--soft)}
+.tbd{font-style:italic;color:var(--soft)}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}@media(max-width:900px){.revs{grid-template-columns:1fr}}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.stars{display:flex;gap:3px;color:var(--gold)}.stars .ic{width:18px;height:18px}
+.rev q{font:italic 400 22px/1.35 Boska,Georgia,serif;flex:1;quotes:"\201C" "\201D"}
+.rev .who{font-size:14.5px;color:var(--soft)}
+.empty{border:1.5px dashed var(--blush2);border-radius:var(--r);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:auto 1fr auto;gap:20px 32px;align-items:center}
+.empty .big{font:italic 400 clamp(60px,7vw,110px)/.8 Boska,Georgia,serif;color:var(--rose)}
+.empty h3{margin:0 0 6px}.empty p{margin:0;color:var(--soft)}
+@media(max-width:760px){.empty{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,110px);align-items:start}
+.faq .ph{aspect-ratio:1;border-radius:50%;overflow:hidden;width:min(100%,380px);margin-top:28px}
+details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:500 clamp(21px,1.7vw,25px)/1.25 Boska,Georgia,serif}
+summary::-webkit-details-marker{display:none}
+summary .ic{color:var(--rose);transition:transform .35s var(--ease);width:22px;height:22px}details[open] summary .ic{transform:rotate(45deg)}
+details p{color:var(--soft);margin:0 0 24px;padding-right:40px}
+@media(max-width:860px){.faq{grid-template-columns:1fr}.faq .ph{display:none}}
+
+/* dark hours band */
+.dark{background:var(--cocoa);color:var(--cream);border-radius:calc(var(--r) + 8px);margin:0 10px;overflow:hidden;position:relative;isolation:isolate}
+.dark>img{position:absolute;right:0;top:0;width:44%;height:100%;object-fit:cover;z-index:-1;opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.dark .muted,.dark .note{color:#dcc7b9}.dark .btn{background:var(--cream);color:var(--cocoa)}.dark .btn.rose{background:#e59d8f;color:#2a1a16}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}@media(max-width:860px){.split{grid-template-columns:1fr}.dark>img{display:none}}
+.hours table{border-collapse:collapse;width:100%;max-width:440px}.hours td{padding:9px 0;border-bottom:1px solid color-mix(in srgb,currentColor 16%,transparent)}.hours td:last-child{text-align:right;white-space:nowrap}.hours .tbd{opacity:.75}.hours .closed{color:var(--rose);font-weight:500}.dark .hours .closed,.site-foot .hours .closed{color:#e59d8f}.hours tr.today td{font-weight:600}.dark .tbd,.site-foot .tbd{color:#cdb6a8}
+
+/* inner page headers */
+.phead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,90px);align-items:end;padding-block:clamp(48px,7vw,110px) clamp(32px,4vw,56px)}
+.phead h1{font-size:clamp(46px,6vw,88px);margin-bottom:.2em}.phead .lede{color:var(--ink);opacity:.85}
+.phead .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
+@media(max-width:860px){.phead{grid-template-columns:1fr}}
+
+/* treatments page */
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:88px;z-index:5;padding:12px 0;background:var(--bg)}
+.chips button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "General Sans",sans-serif;cursor:pointer;transition:border-color .2s,background .2s}.chips button:hover,.chips button.on{border-color:var(--ink)}
+.cat{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);padding-block:clamp(48px,6vw,88px);border-top:1px solid var(--line)}
+.cat .side{position:sticky;top:160px;align-self:start}
+.cat .side .ph{aspect-ratio:4/4.4;border-radius:999px 999px var(--r) var(--r);overflow:hidden;margin-top:24px}
+.cat .side p{color:var(--soft)}.cat .side h2{font-size:clamp(32px,3.2vw,46px);overflow-wrap:normal;hyphens:auto}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;padding:28px 0;border-bottom:1px solid var(--line)}.tr:first-child{padding-top:0}
+.tr h3{margin:0}.tr .price{font:500 30px/1 Boska,Georgia,serif;white-space:nowrap;text-align:right}
+.tr .desc{grid-column:1/-1;margin:0}.tr .inh{grid-column:1/-1;font-size:15.5px;color:var(--soft);margin:4px 0 0}
+.tr ul{grid-column:1/-1;list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tr li{font-size:14px;padding:6px 14px;border-radius:999px;background:var(--blush);display:inline-flex;gap:6px;align-items:center}.tr li .ic{color:var(--rose);width:14px;height:14px}
+.tr .foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap}.tr .dur{color:var(--soft);font-size:15px;display:inline-flex;gap:8px;align-items:center}
+.tr .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:860px){.cat{grid-template-columns:1fr}.cat .side{position:static}.cat .side .ph{aspect-ratio:16/9;border-radius:var(--r)}}
+
+/* about */
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(32px,6vw,110px);align-items:center}
+.story .arch{aspect-ratio:4/5}
+@media(max-width:860px){.story{grid-template-columns:1fr}.story .arch{max-width:440px}}
+.vals{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.vals>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;grid-column:span 2}
+.vals>div:nth-child(4),.vals>div:nth-child(5){grid-column:span 3}
+.vals .ic{width:30px;height:30px;color:var(--rose);margin-bottom:18px}
+.vals b{display:block;font:500 25px/1.15 Boska,Georgia,serif;margin-bottom:8px}.vals p{margin:0;color:var(--soft);font-size:15.5px}
+.vals .img{padding:0;overflow:hidden;position:relative;min-height:260px}.vals .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.vals{grid-template-columns:1fr 1fr}.vals>div,.vals>div:nth-child(4),.vals>div:nth-child(5){grid-column:span 1}.vals .img{grid-column:1/-1!important}}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px)}@media(max-width:900px){.ct{grid-template-columns:1fr}}
+.info{display:grid;gap:26px;align-content:start}
+.chan{display:grid;gap:10px}
+.chan a,.chan div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;overflow-wrap:anywhere}
+.chan a:hover{border-color:var(--ink)}.chan .ic{color:var(--rose);width:22px;height:22px}.chan small{display:block;color:var(--soft);font-size:13px}
+.map{border-radius:var(--r);overflow:hidden;min-height:240px;display:grid;place-items:center;text-align:center;padding:28px;background:var(--blush)}.map iframe{width:100%;height:320px;border:0}
+form{background:var(--card);border:1px solid var(--line);padding:clamp(24px,3vw,44px);border-radius:var(--r);display:grid;gap:18px;align-content:start}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}@media(max-width:560px){.row2{grid-template-columns:1fr}}
+label{display:grid;gap:8px;font-weight:500;font-size:15px}
+input,select,textarea{font:16px "General Sans",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;min-height:52px;width:100%;transition:border-color .2s}
+input:hover,select:hover,textarea:hover{border-color:var(--blush2)}
+textarea{min-height:140px;resize:vertical}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400}.check input{width:22px;min-height:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--rose)}
+.status{padding:16px 18px;border-radius:12px;background:var(--blush);display:none}.status.show{display:block}
+.err{color:var(--rose);font-size:14.5px;font-weight:500}
+
+/* footer */
+.site-foot{background:var(--cocoa);color:var(--cream);border-radius:calc(var(--r) + 8px);margin:clamp(48px,6vw,90px) 10px 10px;padding:clamp(40px,5vw,80px) 0 26px}
+.fcta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;padding-bottom:clamp(36px,4vw,60px);border-bottom:1px solid #ffffff1f;margin-bottom:clamp(36px,4vw,56px)}
+.fcta h2{margin:0;max-width:14ch}.fcta h2 em{color:#e59d8f}
+.fcols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}@media(max-width:900px){.fcols{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fcols{grid-template-columns:1fr}}
+.fcols .h{font:500 24px/1.2 Boska,Georgia,serif;margin:0 0 12px}.site-foot a{color:var(--cream);text-decoration:none}.fcols a{display:block;padding:5px 0}.site-foot a:hover{text-decoration:underline}
+.site-foot p,.site-foot .small{color:#dcc7b9;font-size:15px}
+.site-foot .hours{font-size:14.5px}
+.fbase{margin-top:40px;border-top:1px solid #ffffff1f;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;color:#dcc7b9;align-items:center}
+.fbase .pb{margin-left:auto;display:inline-flex;gap:8px;align-items:center}.fbase .pb img{width:18px;height:18px}
+.legal{max-width:780px}.legal h3{margin-top:1.4em}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-calendar-blank" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol><symbol id="i-drop" viewBox="0 0 256 256"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></symbol><symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="i-flower-lotus" viewBox="0 0 256 256"><path d="M245.83,121.63a15.53,15.53,0,0,0-9.52-7.33,73.51,73.51,0,0,0-22.17-2.22c4-19.85,1-35.55-2.06-44.86a16.15,16.15,0,0,0-18.79-10.88,85.53,85.53,0,0,0-28.55,12.12,94.58,94.58,0,0,0-27.11-33.25,16.05,16.05,0,0,0-19.26,0A94.48,94.48,0,0,0,91.26,68.46,85.53,85.53,0,0,0,62.71,56.34,16.15,16.15,0,0,0,43.92,67.22c-3,9.31-6,25-2.06,44.86a73.51,73.51,0,0,0-22.17,2.22,15.53,15.53,0,0,0-9.52,7.33,16,16,0,0,0-1.6,12.27c3.39,12.57,13.8,36.48,45.33,55.32S113.13,208,128.05,208s42.67,0,74-18.78c31.53-18.84,41.94-42.75,45.33-55.32A16,16,0,0,0,245.83,121.63ZM59.14,72.14a.2.2,0,0,1,.23-.15A70.43,70.43,0,0,1,85.18,83.66,118.65,118.65,0,0,0,80,119.17c0,18.74,3.77,34,9.11,46.28A123.59,123.59,0,0,1,69.57,140C51.55,108.62,55.3,84,59.14,72.14Zm3,103.35C35.47,159.57,26.82,140.05,24,129.7a59.82,59.82,0,0,1,22.5-1.17,129.08,129.08,0,0,0,9.15,19.41,142.28,142.28,0,0,0,34,39.56A114.92,114.92,0,0,1,62.1,175.49ZM128,190.4c-9.33-6.94-32-28.23-32-71.23C96,76.7,118.38,55.24,128,48c9.62,7.26,32,28.72,32,71.19C160,162.17,137.33,183.46,128,190.4ZM170.82,83.66A70.43,70.43,0,0,1,196.63,72a.2.2,0,0,1,.23.15C200.7,84,204.45,108.62,186.43,140a123.32,123.32,0,0,1-19.54,25.48c5.34-12.26,9.11-27.54,9.11-46.28A118.65,118.65,0,0,0,170.82,83.66ZM232,129.72c-2.77,10.25-11.4,29.81-38.09,45.77a114.92,114.92,0,0,1-27.55,12,142.28,142.28,0,0,0,34-39.56,129.08,129.08,0,0,0,9.15-19.41A59.69,59.69,0,0,1,232,129.71Z"/></symbol><symbol id="i-hand-heart" viewBox="0 0 256 256"><path d="M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56ZM119.46,48A31.15,31.15,0,0,1,148.6,67a8,8,0,0,0,14.8,0,31.15,31.15,0,0,1,29.14-19C209.59,48,224,62.65,224,80c0,19.51-15.79,41.58-45.66,63.9l-11.09,2.55A28,28,0,0,0,140,112H100.68C92.05,100.36,88,90.12,88,80,88,62.65,102.41,48,119.46,48ZM16,160H40v40H16Zm203.43,8.21-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z"/></symbol><symbol id="i-instagram-logo" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></symbol><symbol id="i-leaf" viewBox="0 0 256 256"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></symbol><symbol id="i-list" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol><symbol id="i-map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol><symbol id="i-phone" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol><symbol id="i-plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol><symbol id="i-shield-check" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol><symbol id="i-sparkle" viewBox="0 0 256 256"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"/></symbol><symbol id="i-star" viewBox="0 0 256 256"><path d="M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z"/></symbol><symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol></svg>
+
+<header class="top" id="top">
+  <div class="wrap in">
+    <a class="logo" href="#home" aria-label="Moekie's Cookiecare Salon, naar home"><b>Moekie’s</b><small>Cookiecare Salon</small></a>
+    <nav class="nav" id="nav" aria-label="Hoofdmenu">
+      <a href="#home">Home</a><a href="#behandelingen">Behandelingen</a><a href="#over-ons">Over ons</a><a href="#team">Ons team</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn rose book" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Boek nu</a>
+    <button class="burger" id="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="nav"><svg class="ic"><use href="#i-list"/></svg></button>
+  </div>
+</header>
+<div class="mbar"><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak</a></div>
+
+<main>
+<!-- ============ HOME ============ -->
+<section class="view on" id="v-home">
+  <div class="wrap hero">
+    <div class="hero-copy">
+      <h1 id="heroH">Jouw huid verdient de <em>beste verzorging.</em></h1>
+      <p class="lede">Waxen voor vrouwen en gespecialiseerde zorg voor de intieme zone. In een rustige, hygiënische salon in Rotterdam.</p>
+      <div class="cta"><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak <svg class="ic"><use href="#i-arrow-right"/></svg></a><a class="btn ghost" href="#behandelingen">Bekijk behandelingen</a></div>
+    </div>
+    <div class="hero-art">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="arch"><img src="img/hero.webp" alt="Vrouw in badjas zit ontspannen op de rand van een bad in een lichte badkamer" width="960" height="1440" fetchpriority="high"></div>
+      <div class="bubble"><img src="img/roos.webp" alt="" width="960" height="720"></div>
+    </div>
+  </div>
+
+  <div class="wrap usp" data-rv>
+    <div><svg class="ic"><use href="#i-sparkle"/></svg><b>Minder ingegroeide haartjes</b><span>De juiste techniek en nazorg houden je huid soepel.</span></div>
+    <div><svg class="ic"><use href="#i-drop"/></svg><b>Rust na het waxen</b><span>Kalmerende verzorging voor een gevoelige huid.</span></div>
+    <div><svg class="ic"><use href="#i-flower-lotus"/></svg><b>Egalere huidtint</b><span>Trajecten tegen pigmentatie in de intieme zone.</span></div>
+    <div><svg class="ic"><use href="#i-shield-check"/></svg><b>Hygiëne voorop</b><span>Schone materialen bij elke klant, nooit dubbel dippen.</span></div>
+  </div>
+
+  <div class="band"><div class="wrap intro">
+    <div class="ph" data-rv><img src="img/huid.webp" alt="Vrouw met een potje verzorgende crème" loading="lazy" width="960" height="640"></div>
+    <div data-rv style="--d:.12s">
+      <h2>Meer dan glad. Een huid die <em>rustig blijft.</em></h2>
+      <p class="lede">Bij Moekie’s stopt de zorg niet als de hars eraf is. We waxen zorgvuldig en verzorgen daarna je huid, zodat je minder last hebt van rode bultjes, ingegroeide haartjes en verkleuring.</p>
+      <p>Je bent welkom zoals je bent. We nemen de tijd, leggen uit wat we doen en geven je advies mee voor thuis.</p>
+      <a class="link" href="#over-ons">Lees ons verhaal <svg class="ic"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div></div>
+
+  <div class="wrap" style="padding-bottom:clamp(64px,9vw,140px)">
+    <div class="sec-head" data-rv><h2>Waar kun je bij ons <em>voor terecht?</em></h2><a class="btn ghost" href="#behandelingen">Alle behandelingen</a></div>
+    <div class="bento" id="bento"></div>
+  </div>
+
+  <div class="band menuwrap"><div class="wrap">
+    <div class="sec-head" data-rv><h2>Meest geboekt</h2><p class="muted" style="margin:0;max-width:40ch">Kies je behandeling en boek direct online. Bij Treatwell kies je zelf een medewerker en tijdstip.</p></div>
+    <div class="menu" id="popular"></div>
+    <p class="note" style="margin-top:26px">Prijzen en behandelduur zijn voorbeeldwaarden en worden aangepast aan de actuele prijslijst.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="sec-head" data-rv><h2>Zo verloopt <em>je afspraak</em></h2><a class="link" href="#behandelingen">Bekijk de Cookiecare signature <svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <div class="steps">
+      <div class="step" data-rv><div class="n"><svg class="ic"><use href="#i-hand-heart"/></svg></div><h3>Huidcheck</h3><p>We bekijken je huid en bespreken je wensen en eventuele klachten.</p></div>
+      <div class="step" data-rv style="--d:.08s"><div class="n"><svg class="ic"><use href="#i-sparkle"/></svg></div><h3>Waxen</h3><p>Zorgvuldig waxen in kleine delen, met huidvriendelijke hars.</p></div>
+      <div class="step" data-rv style="--d:.16s"><div class="n"><svg class="ic"><use href="#i-drop"/></svg></div><h3>Kalmeren</h3><p>Een verkoelende lotion, masker of serum brengt je huid tot rust.</p></div>
+      <div class="step" data-rv style="--d:.24s"><div class="n"><svg class="ic"><use href="#i-leaf"/></svg></div><h3>Advies voor thuis</h3><p>Je krijgt persoonlijk advies mee om je resultaat vast te houden.</p></div>
+    </div>
+  </div></div>
+
+  <div class="full">
+    <img src="img/hygiene.webp" alt="Schone, opgevouwen witte handdoeken op een houten bankje" loading="lazy" width="690" height="640">
+    <div class="card" data-rv>
+      <h2>Hygiëne <em>voorop</em></h2>
+      <p class="muted" style="margin:0">Een rustige, discrete ruimte waar je je op je gemak voelt, ook bij je eerste afspraak.</p>
+      <ul>
+        <li><svg class="ic"><use href="#i-check"/></svg>Schone handschoenen bij iedere klant</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Wegwerpspatels, en nooit dubbel dippen</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Een ontsmette behandelplek, elke keer opnieuw</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="band"><div class="wrap team2">
+    <div data-rv><h2>Bij wie kom <em>je terecht?</em></h2><p class="lede">Je wordt behandeld door specialisten die jouw huid kennen en de tijd voor je nemen.</p><a class="link" href="#team">Maak kennis met het team <svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <div class="mini" id="teamMini" data-rv style="--d:.1s"></div>
+  </div></div>
+
+  <div class="wrap" style="padding-bottom:clamp(64px,9vw,140px)">
+    <div class="sec-head" data-rv><h2>Wat klanten <em>zeggen</em></h2><a class="btn ghost" data-reviews href="https://www.treatwell.nl/" target="_blank" rel="noopener">Reviews op Treatwell <svg class="ic"><use href="#i-arrow-up-right"/></svg></a></div>
+    <div class="revs-slot" data-n="3" data-rv></div>
+  </div>
+
+  <div class="band" style="padding-top:0"><div class="wrap faq">
+    <div data-rv><h2>Goed om te <em>weten</em></h2><p class="muted">Staat je vraag er niet tussen? Bel of mail ons gerust, we denken met je mee.</p><a class="link" href="#contact">Naar contact <svg class="ic"><use href="#i-arrow-right"/></svg></a><div class="ph"><img src="img/badjas.webp" alt="Crèmekleurige badjas met een takje lavendel" loading="lazy" width="1024" height="727"></div></div>
+    <div id="faq" data-rv style="--d:.1s"></div>
+  </div></div>
+
+  <div class="dark band">
+    <img src="img/kaars.webp" alt="" loading="lazy" width="1024" height="683">
+    <div class="wrap split">
+      <div><h2>Openingstijden</h2><div class="hours"></div></div>
+      <div><h2>Liever eerst even bellen?</h2><p class="muted">Twijfel je welke behandeling bij je past, of heb je een gevoelige huid? Neem gerust contact op.</p><div class="cta"><a class="btn" href="#contact">Naar contact</a><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEHANDELINGEN ============ -->
+<section class="view" id="v-behandelingen">
+  <div class="wrap phead">
+    <div><h1>Behandelingen <em>en prijzen</em></h1><p class="lede">Van een snelle bikinilijn tot een volledig huidtraject. Elke behandeling boek je direct online via Treatwell, waar je zelf een medewerker en tijdstip kiest.</p></div>
+    <div class="ph"><img src="img/verzorging.webp" alt="Vrouw in badjas brengt verzorgende crème aan" width="960" height="640"></div>
+  </div>
+  <div class="wrap">
+    <div class="chips" id="chips"></div>
+    <div id="cats"></div>
+    <p class="note" style="margin-top:10px">Prijzen en behandelduur zijn voorbeeldwaarden en worden aangepast aan de actuele prijslijst. Twijfel je? Begin met een huidanalyse, dan kijken we samen wat je huid nodig heeft.</p>
+  </div>
+</section>
+
+<!-- ============ OVER ONS ============ -->
+<section class="view" id="v-over-ons">
+  <div class="band"><div class="wrap story">
+    <div>
+      <h1 style="font-size:clamp(46px,6vw,88px)">Over <em>Moekie’s</em></h1>
+      <p class="lede">Moekie’s Cookiecare Salon is ontstaan uit een eenvoudige overtuiging: waxen hoort niet te eindigen bij een gladde huid. Het gaat erom hoe je huid zich de dagen erna voelt, en hoe jij je voelt.</p>
+      <p>Veel vrouwen kennen het: rode bultjes na het waxen, ingegroeide haartjes, of een donkere verkleuring langs de bikinilijn waar je je onzeker over voelt. Daar specialiseren wij ons in. We combineren zorgvuldig waxen met gerichte verzorging van de intieme zone, zodat je huid rustiger, gladder en egaler wordt.</p>
+      <p>Onze visie op verzorging is persoonlijk. Geen lopende band, maar een behandeling die past bij jouw huid, met uitleg over wat we doen en eerlijk advies voor thuis.</p>
+      <p class="note">Ruimte voor het persoonlijke verhaal van de oprichtster: hoe en waarom de salon begon.</p>
+      <a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak <svg class="ic"><use href="#i-arrow-right"/></svg></a>
+    </div>
+    <div class="arch"><img src="img/bloem.webp" alt="Roze bloem in een witte kan op een houten tafel" width="960" height="720"></div>
+  </div></div>
+  <div class="band menuwrap"><div class="wrap">
+    <h2 style="margin-bottom:clamp(28px,3.5vw,48px)">Waar we <em>voor staan</em></h2>
+    <div class="vals">
+      <div><svg class="ic"><use href="#i-hand-heart"/></svg><b>Persoonlijke aandacht</b><p>We nemen de tijd, luisteren naar je wensen en stemmen elke behandeling af op jouw huid.</p></div>
+      <div><svg class="ic"><use href="#i-sparkle"/></svg><b>Professionele behandelingen</b><p>Vakkundig waxen met huidvriendelijke hars en producten die geschikt zijn voor de intieme zone.</p></div>
+      <div class="img"><img src="img/nazorg.webp" alt="Vrouw met handdoek in het haar verzorgt haar huid" loading="lazy" width="960" height="640"></div>
+      <div><svg class="ic"><use href="#i-shield-check"/></svg><b>Hygiëne en kwaliteit</b><p>Schone handschoenen, wegwerpspatels en een ontsmette behandelplek, bij iedere klant opnieuw.</p></div>
+      <div><svg class="ic"><use href="#i-leaf"/></svg><b>Vertrouwd en ontspannen</b><p>Een rustige, discrete ruimte waar je je op je gemak voelt. We kijken verder dan vandaag: minder irritatie en een egalere huid.</p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="view" id="v-team">
+  <div class="wrap phead" style="grid-template-columns:1fr auto">
+    <div><h1>Ons <em>team</em></h1><p class="lede">Je behandeling is persoonlijk, dus je wilt weten bij wie je komt. Maak hier kennis met de specialisten van Moekie’s.</p></div>
+    <div><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Boek bij je favoriete medewerker</a></div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(48px,6vw,90px)">
+    <div class="people" id="people"></div>
+    <p class="note" style="margin-top:26px">Namen, foto’s en introducties worden ingevuld zodra de gegevens van de medewerkers bekend zijn.</p>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="view" id="v-reviews">
+  <div class="wrap phead" style="grid-template-columns:1fr auto">
+    <div><h1>Reviews</h1><p class="lede">Echte ervaringen van klanten, met hun toestemming. Alle beoordelingen lees je ook op onze Treatwell-pagina.</p></div>
+    <div><a class="btn" data-reviews href="https://www.treatwell.nl/" target="_blank" rel="noopener">Alle reviews op Treatwell <svg class="ic"><use href="#i-arrow-up-right"/></svg></a></div>
+  </div>
+  <div class="wrap" style="padding-bottom:clamp(48px,6vw,90px)"><div class="revs-slot" data-n="9"></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="view" id="v-contact">
+  <div class="wrap phead" style="grid-template-columns:1fr auto">
+    <div><h1>Contact</h1><p class="lede">Een afspraak maak je het snelst via Treatwell. Voor vragen kun je ons bellen, mailen of het formulier gebruiken.</p></div>
+    <div><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak</a></div>
+  </div>
+  <div class="wrap ct" style="padding-bottom:clamp(48px,6vw,90px)">
+    <div class="info">
+      <div class="chan">
+        <div><svg class="ic"><use href="#i-map-pin"/></svg><span><small>Adres</small><span data-c="address"></span></span></div>
+        <a data-href="tel" data-c2="phone"><svg class="ic"><use href="#i-phone"/></svg><span><small>Telefoon</small><span data-c="phone"></span></span></a>
+        <a data-href="mailto" data-c2="email"><svg class="ic"><use href="#i-envelope-simple"/></svg><span><small>E-mail</small><span data-c="email"></span></span></a>
+        <a data-ig target="_blank" rel="noopener"><svg class="ic"><use href="#i-instagram-logo"/></svg><span><small>Instagram</small><span data-c="instagramName"></span></span></a>
+      </div>
+      <p class="note" style="margin:0">Adres, telefoonnummer en e-mail zijn voorbeeldgegevens.</p>
+      <div class="map" id="map"></div>
+      <div><h3>Openingstijden</h3><div class="hours"></div></div>
+    </div>
+    <form id="form" novalidate>
+      <h2 style="margin:0">Stuur ons een bericht</h2>
+      <div class="row2">
+        <label for="f-name">Naam<input id="f-name" name="naam" autocomplete="name" required></label>
+        <label for="f-phone">Telefoon (optioneel)<input id="f-phone" name="telefoon" type="tel" autocomplete="tel"></label>
+      </div>
+      <label for="f-mail">E-mailadres<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-treat">Gaat je vraag over een behandeling?<select id="f-treat" name="behandeling"><option value="">Algemene vraag</option></select></label>
+      <label for="f-msg">Je bericht<textarea id="f-msg" name="bericht" required></textarea></label>
+      <label class="check" for="f-ok"><input id="f-ok" type="checkbox" required><span>Ik ga akkoord met de verwerking van mijn gegevens volgens de <a href="#privacy">privacyverklaring</a>.</span></label>
+      <div class="err" id="ferr" role="alert"></div>
+      <button class="btn" type="submit">Verstuur bericht <svg class="ic"><use href="#i-arrow-right"/></svg></button>
+      <div class="status" id="fstatus" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PRIVACY ============ -->
+<section class="view" id="v-privacy">
+<div class="band"><div class="wrap legal">
+  <h1 style="font-size:clamp(40px,4.6vw,60px)">Privacyverklaring en cookiebeleid</h1>
+  <p class="note">Basistekst om aan te vullen met de bedrijfsgegevens (KvK-nummer, adres) en te laten controleren.</p>
+  <h3>Wie zijn wij</h3><p>Moekie’s Cookiecare Salon, gevestigd in Rotterdam, is verantwoordelijk voor de verwerking van persoonsgegevens zoals beschreven in deze verklaring.</p>
+  <h3>Welke gegevens verwerken wij</h3><p>Als je het contactformulier invult, ontvangen wij je naam, e-mailadres, eventueel je telefoonnummer en je bericht. Deze gegevens gebruiken we alleen om je vraag te beantwoorden en bewaren we niet langer dan nodig.</p>
+  <h3>Afspraken via Treatwell</h3><p>Afspraken worden gemaakt via Treatwell. Treatwell verwerkt de gegevens die je bij het boeken invult volgens hun eigen privacybeleid. Wij ontvangen de gegevens die nodig zijn om je afspraak uit te voeren.</p>
+  <h3>Delen met derden</h3><p>We verkopen je gegevens nooit en delen ze alleen als dat nodig is voor onze dienstverlening of wettelijk verplicht is.</p>
+  <h3>Cookies</h3><p>Deze website gebruikt alleen functionele cookies die nodig zijn om de site te laten werken. Ingesloten diensten zoals Google Maps en Instagram kunnen eigen cookies plaatsen; die worden pas geladen nadat je daar toestemming voor geeft.</p>
+  <h3>Jouw rechten</h3><p>Je hebt het recht om je gegevens in te zien, te laten corrigeren of te laten verwijderen. Stuur hiervoor een e-mail naar <span data-c="email"></span>. Heb je een klacht, dan kun je die indienen bij de Autoriteit Persoonsgegevens.</p>
+</div></div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="fcta"><h2>Klaar voor een huid die <em>rustig blijft?</em></h2><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak <svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <div class="fcols">
+      <div><p class="h">Moekie’s Cookiecare Salon</p><p>Waxsalon en specialist in intieme huidverzorging voor vrouwen in Rotterdam.</p></div>
+      <div><p class="h">Menu</p><a href="#behandelingen">Behandelingen</a><a href="#over-ons">Over ons</a><a href="#team">Ons team</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+      <div><p class="h">Contact</p><span class="small" data-c="address" style="display:block;padding:5px 0"></span><a data-href="tel" data-c2="phone"><span data-c="phone"></span></a><a data-href="mailto" data-c2="email"><span data-c="email"></span></a><a data-ig target="_blank" rel="noopener">Instagram</a></div>
+      <div><p class="h">Open</p><div class="hours"></div></div>
+    </div>
+    <div class="fbase"><span>© <span id="yr"></span> Moekie’s Cookiecare Salon</span><a href="#privacy">Privacyverklaring en cookiebeleid</a><a class="pb" href="https://funnelbricks.com" target="_blank" rel="noopener"><img src="img/funnelbricks.svg" alt="" width="18" height="18">Powered by Funnelbricks</a></div>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== Pas hier alle gegevens aan ===== */
+const C={
+  treatwell:"https://www.treatwell.nl/",           // Treatwell-pagina van de salon (alle boekknoppen)
+  treatwellReviews:"https://www.treatwell.nl/",    // Link naar de reviews op Treatwell
+  instagram:"https://www.instagram.com/", instagramName:"@moekiescookiecare",
+  address:"Straatnaam 00, 3000 AA Rotterdam", phone:"010 000 00 00", email:"info@moekiescookiecare.nl",
+  mapsEmbed:"",     // plak hier de 'Kaart insluiten'-URL van Google Maps
+  formEndpoint:""   // bv. Formspree- of eigen endpoint om berichten echt te versturen
+};
+// "" = nog in te vullen · "Gesloten" = gesloten · anders bv. "09:00 - 18:00"
+const H=[["Maandag",""],["Dinsdag",""],["Woensdag",""],["Donderdag",""],["Vrijdag",""],["Zaterdag",""],["Zondag",""]];
+// Alleen echte reviews met toestemming, bv. {s:5,q:"Tekst",n:"Voornaam",b:"Brazilian wax"}
+const REVIEWS=[];
+const CATS=[
+ {id:"wax",t:"Waxbehandelingen",d:"Waxen met huidvriendelijke hars op lage temperatuur, afgerond met kalmerende verzorging.",img:"glad",alt:"Vrouw in badjas in een lichte badkamer"},
+ {id:"intiem",t:"Intieme verzorging",d:"Gespecialiseerde zorg voor de gevoelige huid van de intieme zone, tijdens en na het waxen.",img:"nazorg",alt:"Vrouw verzorgt haar huid met crème"},
+ {id:"huid",t:"Huidverbetering",d:"Gerichte trajecten tegen verkleuring, pigmentatie, puistjes en irritatie.",img:"serum",alt:"Vrouw brengt serum aan met een pipet"},
+ {id:"extra",t:"Aanvullende behandelingen",d:"Kleine extra’s en persoonlijk advies om je resultaat thuis vast te houden.",img:"ritueel",alt:"Verzorgingsproducten, kaars en orchideeën"}];
+const T=[
+ {c:"wax",n:"Bikinilijn wax",d:"Strak en verzorgd langs de lijn van je bikini.",i:"Huid reinigen, waxen met warme hars en afronden met een kalmerende olie.",v:["Weken glad","Zacht voor de gevoelige huid","Advies voor thuis"],m:30,p:35,pop:1},
+ {c:"wax",n:"Brazilian wax",d:"De intieme zone glad, met een smal strookje of driehoekje naar keuze.",i:"Voorbereiden van de huid, waxen in kleine delen en verzorgen met een verkoelende lotion.",v:["Langdurig resultaat","Haar groeit fijner terug","Minder irritatie dan scheren"],m:45,p:45,pop:1},
+ {c:"wax",n:"Hollywood wax",d:"De volledige intieme zone, helemaal glad.",i:"Grondige reiniging, waxen van de volledige zone en kalmerende nazorg.",v:["Volledig glad","Gelijkmatige teruggroei","Fris en verzorgd gevoel"],m:50,p:50},
+ {c:"wax",n:"Oksels",d:"Snel, schoon en zonder stoppels.",i:"Reinigen, waxen en afronden met een verzachtende lotion.",v:["Geen scheerirritatie","Langer glad"],m:15,p:18},
+ {c:"wax",n:"Onderbenen",d:"Gladde onderbenen tot en met de knie.",i:"Waxen van enkel tot knie, afgerond met een voedende olie.",v:["Weken glad","Zachtere huid"],m:30,p:30},
+ {c:"wax",n:"Hele benen",d:"Van enkel tot bikinilijn, volledig glad.",i:"Waxen van de volledige benen en voedende nazorg.",v:["Weken glad","Minder ingegroeide haartjes dan scheren"],m:50,p:48},
+ {c:"wax",n:"Gezicht",d:"Bovenlip, kin of kaaklijn, met extra zachte hars.",i:"Waxen van de gekozen zone met hars voor het gezicht.",v:["Precies resultaat","Geschikt voor een gevoelige huid"],m:15,p:15},
+ {c:"intiem",n:"Cookiecare signature",d:"Onze kenmerkende behandeling: waxen plus een verzorgend ritueel voor de intieme huid.",i:"Huidcheck, Brazilian of Hollywood wax, milde enzympeeling, kalmerend masker en verzorgend serum.",v:["Glad én rustig","Minder kans op bultjes","Persoonlijk thuisadvies"],m:75,p:75,pop:1},
+ {c:"intiem",n:"Kalmerende na-wax behandeling",d:"Voor een onrustige, rode of gevoelige huid na het waxen.",i:"Zachte reiniging, verkoelend masker en een herstellend serum.",v:["Vermindert roodheid","Herstelt de huidbarrière"],m:30,p:35},
+ {c:"intiem",n:"Ingegroeide haartjes behandeling",d:"Verlichting en een gladdere huid bij ingegroeide haartjes.",i:"Peeling, vrijmaken van ingegroeide haartjes en een ontstekingsremmende verzorging.",v:["Minder bultjes","Gladdere huid","Advies om terugkeer te voorkomen"],m:40,p:45,pop:1},
+ {c:"huid",n:"Pigmentatie- en verkleuringstraject",d:"Werkt aan een egalere huidtint in de bikinizone, liezen of oksels.",i:"Huidanalyse, milde peeling en een gericht serum. Prijs per sessie, als traject van meerdere sessies.",v:["Egalere huidtint","Afgestemd op jouw huidtype","Zichtbaar resultaat over tijd"],m:45,p:55},
+ {c:"huid",n:"Anti-puistjes en irritatie behandeling",d:"Voor puistjes en irritaties rond de intieme zone of op het lichaam.",i:"Dieptereiniging, zuiverend masker en kalmerende verzorging.",v:["Rustigere huid","Minder ontstekingen"],m:40,p:45},
+ {c:"huid",n:"Huidanalyse en advies",d:"Weten wat je huid nodig heeft voordat je begint.",i:"Bekijken van je huid, bespreken van je klachten en een persoonlijk behandelplan.",v:["Duidelijk plan","Advies voor thuis"],m:20,p:20},
+ {c:"extra",n:"Verzorgende peeling",d:"Als los moment of als aanvulling op je wax.",i:"Milde peeling van de gekozen zone en een hydraterende afronding.",v:["Voorkomt ingegroeide haartjes","Zachte, frisse huid"],m:20,p:25},
+ {c:"extra",n:"Hydraterend masker",d:"Een extra verzorgend moment na je behandeling.",i:"Kalmerend en hydraterend masker op de behandelde zone.",v:["Kalmeert","Voedt de huid"],m:15,p:15}];
+const TEAM=[
+ {role:"Eigenaar en waxspecialist"},
+ {role:"Huidspecialist intieme verzorging"},
+ {role:"Schoonheidsspecialist"}];
+// Algemeen waxadvies; laat de salon dit controleren en aanvullen.
+const FAQ=[
+ ["Hoe lang moet mijn haar zijn om te waxen?","Ongeveer een halve centimeter is ideaal, zodat de hars het haar goed kan pakken. Heb je net geschoren, wacht dan twee tot drie weken."],
+ ["Doet waxen pijn?","Het voelt even scherp, vooral de eerste keer. We werken in kleine delen en verzorgen je huid direct na, zodat het snel weer rustig wordt. Bij volgende keren voelen de meeste vrouwen minder."],
+ ["Hoe bereid ik me voor?","Kom met een schone huid, zonder bodylotion of olie op de te waxen zone. Een milde peeling een paar dagen van tevoren helpt tegen ingegroeide haartjes."],
+ ["Wat doe ik na het waxen?","Vermijd de eerste 24 uur zon, sauna, sporten en strakke kleding op de behandelde zone. Je krijgt bij ons persoonlijk advies mee voor thuis."],
+ ["Hoe maak of verzet ik een afspraak?","Via Treatwell boek je online, kies je zelf een medewerker en tijdstip en verzet je ook je afspraak. Lukt het niet, bel of mail ons dan."]];
+/* ===================================== */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const ic=n=>`<svg class="ic"><use href="#i-${n}"/></svg>`;
+const eur=p=>"€ "+p;const min=m=>m+" min";
+const book=(label,cls)=>`<a class="btn ${cls||"rose"}" data-book href="${esc(C.treatwell)}" target="_blank" rel="noopener">${label}</a>`;
+const $=id=>document.getElementById(id);
+
+// headline word reveal
+const hh=$("heroH");let wi=0;
+const wrapWords=node=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w))f.append(w);else{const s=document.createElement("span");s.className="w";s.style.setProperty("--i",wi++);s.textContent=w;f.append(s)}});n.replaceWith(f)}else wrapWords(n)})};wrapWords(hh);
+
+$("bento").innerHTML=CATS.map((c,k)=>`<a class="tile ${"abcd"[k]}" href="#behandelingen" data-go="${c.id}" data-rv style="--d:${k*.07}s"><img src="img/${c.img}.webp" alt="${esc(c.alt)}" loading="lazy"><div class="t"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="go">${T.filter(t=>t.c===c.id).length} behandelingen ${ic("arrow-right")}</span></div></a>`).join("");
+
+$("popular").innerHTML=T.filter(t=>t.pop).map(t=>`<div class="mi" data-rv><h3>${esc(t.n)}</h3><span class="pr">${eur(t.p)}</span><p>${esc(t.d)}</p><div class="row"><span>${ic("clock")} ${min(t.m)}</span><a class="link" data-book href="${esc(C.treatwell)}" target="_blank" rel="noopener">Boek deze behandeling ${ic("arrow-up-right")}</a></div></div>`).join("");
+
+$("chips").innerHTML=CATS.map(c=>`<button type="button" data-cat="${c.id}">${esc(c.t)}</button>`).join("");
+$("cats").innerHTML=CATS.map(c=>`<section class="cat" id="cat-${c.id}"><div class="side"><h2 style="margin:0 0 .3em">${esc(c.t)}</h2><p>${esc(c.d)}</p><div class="ph"><img src="img/${c.img}.webp" alt="${esc(c.alt)}" loading="lazy"></div></div><div>${T.filter(t=>t.c===c.id).map(t=>`<article class="tr"><h3>${esc(t.n)}</h3><span class="price">${eur(t.p)}</span><p class="desc">${esc(t.d)}</p><p class="inh"><b>Wat het inhoudt:</b> ${esc(t.i)}</p><ul aria-label="Voordelen">${t.v.map(v=>`<li>${ic("check")}${esc(v)}</li>`).join("")}</ul><div class="foot"><span class="dur">${ic("clock")} ${min(t.m)}</span>${book("Boek deze behandeling "+ic("arrow-up-right"))}</div></article>`).join("")}</div></section>`).join("");
+const toCat=id=>{const el=$("cat-"+id);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)toCat(b.dataset.cat)});
+let pendingCat=null;document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a)pendingCat=a.dataset.go});
+
+const portrait=()=>`<div class="portrait"><div>${ic("flower-lotus")}Portretfoto volgt</div></div>`;
+$("people").innerHTML=TEAM.map(p=>`<article class="person">${portrait(p)}<div><h3 class="tbd">Naam medewerker</h3><p class="role">${esc(p.role)}</p></div><p class="tbd" style="margin:0">Korte persoonlijke introductie: wie ze is en waarom ze van dit vak houdt.</p><dl><dt>Specialisaties</dt><dd class="tbd">Nog in te vullen</dd><dt>Ervaring en opleidingen</dt><dd class="tbd">Nog in te vullen</dd></dl></article>`).join("");
+$("teamMini").innerHTML=TEAM.slice(0,2).map(p=>`<article class="person">${portrait(p)}<div><h3 class="tbd" style="font-size:22px">Naam medewerker</h3><p class="role" style="font-size:15px">${esc(p.role)}</p></div></article>`).join("");
+
+const stars=n=>`<div class="stars" aria-label="${n} van 5 sterren">${ic("star").repeat(n)}</div>`;
+document.querySelectorAll(".revs-slot").forEach(el=>{el.innerHTML=REVIEWS.length
+  ?`<div class="revs">${REVIEWS.slice(0,+el.dataset.n).map(r=>`<article class="rev">${stars(r.s)}<q>${esc(r.q)}</q><div class="who">${esc(r.n)}, ${esc(r.b)}</div></article>`).join("")}</div>`
+  :`<div class="empty"><span class="big" aria-hidden="true">“</span><div><h3>Hier komen echte reviews</h3><p>We tonen alleen ervaringen van klanten die daar toestemming voor gaven. Tot die tijd lees je alle beoordelingen op Treatwell.</p></div><a class="btn ghost" data-reviews href="${esc(C.treatwellReviews)}" target="_blank" rel="noopener">Lees reviews</a></div>`});
+
+$("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}${ic("plus")}</summary><p>${esc(a)}</p></details>`).join("");
+
+const today=(new Date().getDay()+6)%7;
+const hrs=`<table><tbody>${H.map(([d,v],k)=>`<tr class="${k===today?"today":""}"><td>${d}</td><td class="${v===""?"tbd":/gesloten/i.test(v)?"closed":""}">${v===""?"nog in te vullen":esc(v)}</td></tr>`).join("")}</tbody></table>`;
+document.querySelectorAll(".hours").forEach(h=>h.innerHTML=hrs);
+
+document.querySelectorAll("[data-book]").forEach(a=>a.href=C.treatwell);
+document.querySelectorAll("[data-reviews]").forEach(a=>a.href=C.treatwellReviews);
+document.querySelectorAll("[data-ig]").forEach(a=>a.href=C.instagram);
+document.querySelectorAll("[data-c]").forEach(el=>el.textContent=C[el.dataset.c]);
+document.querySelectorAll("[data-href]").forEach(a=>a.href=a.dataset.href+":"+C[a.dataset.c2].replace(/\s/g,""));
+$("yr").textContent=new Date().getFullYear();
+
+const mapQ="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Moekie's Cookiecare Salon "+C.address);
+$("map").innerHTML=C.mapsEmbed?`<iframe src="${esc(C.mapsEmbed)}" title="Locatie op Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`:`<div><p style="margin:0 auto 14px">Hier komt de Google Maps-kaart met onze locatie.</p><a class="btn" href="${esc(mapQ)}" target="_blank" rel="noopener">${ic("map-pin")} Route in Google Maps</a></div>`;
+
+const sel=$("f-treat");sel.innerHTML+=T.map(t=>`<option>${esc(t.n)}</option>`).join("");
+const form=$("form"),ferr=$("ferr"),fst=$("fstatus");
+form.addEventListener("submit",async e=>{e.preventDefault();ferr.textContent="";fst.className="status";
+  const n=form.naam.value.trim(),m=form.email.value.trim(),msg=form.bericht.value.trim();
+  if(!n||!msg){ferr.textContent="Vul je naam en je bericht in.";return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){ferr.textContent="Vul een geldig e-mailadres in.";return}
+  if(!$("f-ok").checked){ferr.textContent="Geef toestemming voor het verwerken van je gegevens.";return}
+  if(!C.formEndpoint){fst.textContent="Je bericht is compleet, maar het formulier is in deze voorbeeldversie nog niet gekoppeld, dus er is niets verstuurd. Mail ons gerust op "+C.email+".";fst.classList.add("show");return}
+  try{const r=await fetch(C.formEndpoint,{method:"POST",headers:{Accept:"application/json"},body:new FormData(form)});if(!r.ok)throw 0;form.reset();fst.textContent="Bedankt voor je bericht! We reageren zo snel mogelijk.";fst.classList.add("show")}
+  catch(x){ferr.textContent="Versturen lukte niet. Probeer het later opnieuw of mail ons op "+C.email+"."}});
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{rootMargin:"0px 0px -8% 0px"});
+const watch=()=>document.querySelectorAll(".view.on [data-rv]:not(.in)").forEach(el=>io.observe(el));
+
+// nav: solid after scroll, hide on scroll down
+const top=$("top"),nav=$("nav"),burger=$("burger");let lastY=scrollY,tick=false;
+const onScroll=()=>{const y=scrollY;top.classList.toggle("solid",y>10);
+  if(!nav.classList.contains("open")&&y>140&&y-lastY>6)top.classList.add("hide");else if(lastY-y>6||y<=140)top.classList.remove("hide");
+  lastY=y;tick=false};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+burger.addEventListener("click",()=>{const o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Menu sluiten":"Menu openen");burger.innerHTML=ic(o?"x":"list")});
+
+const titles={home:"Moekie's Cookiecare Salon · Waxsalon Rotterdam",behandelingen:"Behandelingen en prijzen · Moekie's Cookiecare Salon","over-ons":"Over ons · Moekie's Cookiecare Salon",team:"Ons team · Moekie's Cookiecare Salon",reviews:"Reviews · Moekie's Cookiecare Salon",contact:"Contact · Moekie's Cookiecare Salon",privacy:"Privacy en cookies · Moekie's Cookiecare Salon"};
+const show=()=>{let h=location.hash.slice(1);if(!titles[h])h="home";
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+h));
+  nav.querySelectorAll("a").forEach(a=>a.classList.toggle("cur",a.getAttribute("href")==="#"+h));
+  nav.classList.remove("open");burger.innerHTML=ic("list");burger.setAttribute("aria-expanded","false");
+  document.title=titles[h];window.scrollTo(0,0);top.classList.remove("hide");watch();
+  if(h==="behandelingen"&&pendingCat){const c=pendingCat;pendingCat=null;requestAnimationFrame(()=>toCat(c))}};
+addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
