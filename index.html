@@ -6,6 +6,7 @@
 <title>Moekie's Cookiecare Salon · Waxsalon Rotterdam</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Moekie's Cookiecare Salon in Rotterdam: waxsalon voor vrouwen en specialist in intieme huidverzorging. Minder ingegroeide haartjes, irritatie en pigmentatie. Boek direct via Treatwell.">
+<meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#fbf6f1">
 <meta property="og:title" content="Moekie's Cookiecare Salon · Waxsalon Rotterdam">
 <meta property="og:description" content="Waxbehandelingen en intieme huidverzorging voor vrouwen in Rotterdam. Jouw huid verdient de beste verzorging.">
@@ -21,13 +22,12 @@
 /* Moekie's Cookiecare Salon (Funnelbricks redesign)
    Look: brand palette kept (cream, blush, champagne, cocoa, rose for booking), real photography in arched frames.
    Shape rule: images = arch (top fully round) or 24px; cards = 20px; buttons/chips = pill. Type: Boska display + General Sans text. */
-:root{color-scheme:light dark;
+:root{color-scheme:only light;
   --bg:light-dark(#fbf6f1,#1a1311);--ink:light-dark(#35231e,#f4e8df);--soft:light-dark(#6c5249,#c9b3a6);
   --blush:light-dark(#f5e3dd,#2c1f1b);--blush2:light-dark(#ebcbc1,#553a33);--champ:light-dark(#efe1cd,#362a20);
   --gold:light-dark(#b38c55,#d9b67e);--rose:light-dark(#a14f45,#e59d8f);--onrose:light-dark(#fff,#1a1311);
   --card:light-dark(#fffaf6,#241a16);--line:light-dark(#ead8cb,#3b2b25);--cocoa:#2e1e19;--cream:#fbf3ea;
   --pad:clamp(20px,4.5vw,88px);--r:20px;--ease:cubic-bezier(.16,1,.3,1)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "General Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -43,7 +43,6 @@ p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}a{color:inherit}img{max-width:1
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -16px #2e1e1999}.btn:active{transform:translateY(0) scale(.98)}
 .btn .ic{transition:transform .35s var(--ease)}.btn:hover .ic{transform:translateX(3px)}
 .btn.rose{background:var(--rose);color:var(--onrose)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--blush2)}.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn:not(.rose):not(.ghost){background:var(--cream);color:var(--cocoa)}}
 .link{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:underline;text-decoration-color:var(--blush2);text-underline-offset:6px;text-decoration-thickness:1.5px}.link:hover{text-decoration-color:var(--rose)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
 .arch{border-radius:999px 999px var(--r) var(--r);overflow:hidden}.arch img,.ph img{width:100%;height:100%;object-fit:cover}
