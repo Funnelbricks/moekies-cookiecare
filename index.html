@@ -143,11 +143,15 @@ main{padding-top:78px}
 @media(max-width:860px){.team2{grid-template-columns:1fr}}
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
 .mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.person{display:flex;flex-direction:column;gap:16px}
-.portrait{aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);background:linear-gradient(160deg,var(--blush),var(--champ));display:grid;place-items:center;text-align:center;color:var(--soft);font-size:14px;padding:20px}
-.portrait .ic{display:block;margin:0 auto 10px;width:44px;height:44px;color:var(--rose);opacity:.6}
-.person h3{margin:0}.role{color:var(--rose);font-weight:500;margin:0}
-.person dl{margin:0;display:grid;gap:6px;font-size:15.5px}.person dt{font-weight:600}.person dd{margin:0 0 6px;color:var(--soft)}
+.person{display:flex;flex-direction:column;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 26px}
+.person .pb{flex:1;padding:0 14px;display:flex;flex-direction:column;gap:10px}
+.portrait{aspect-ratio:4/4.4;border-radius:999px 999px calc(var(--r) - 6px) calc(var(--r) - 6px);background:linear-gradient(160deg,var(--blush),var(--champ));display:grid;place-items:center;text-align:center;color:var(--soft);font-size:14px;padding:20px;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}.portrait:has(img){padding:0}
+.portrait .ic{display:block;margin:0 auto 10px;width:40px;height:40px;color:var(--rose);opacity:.6}
+.person h3{margin:0;font-size:clamp(24px,2.2vw,30px)}.role{color:var(--rose);font-weight:500;margin:0;font-size:15px}.person p{margin:0}.person .intro{color:var(--soft)}
+.person dl{margin:0;display:grid;gap:4px;font-size:15.5px}.person dt{font-weight:600}.person dd{margin:0 0 6px;color:var(--soft)}
+.person .link{margin-top:auto;padding-top:8px;align-self:flex-start}
+@media(max-width:560px){.people .person{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:16px;padding:10px 10px 10px 10px}.people .person .pb{padding:0;gap:6px}.people .person h3{font-size:22px;hyphens:auto;overflow-wrap:anywhere}.people .person .link{font-size:15px}.people .portrait{padding:6px;font-size:0}.people .portrait .ic{margin:0;width:30px;height:30px}.people .person .link{padding-top:4px}.mini .portrait{font-size:0}}
 .tbd{font-style:italic;color:var(--soft)}
 
 /* reviews */
@@ -182,7 +186,8 @@ details p{color:var(--soft);margin:0 0 24px;padding-right:40px}
 .phead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,90px);align-items:end;padding-block:clamp(48px,7vw,110px) clamp(32px,4vw,56px)}
 .phead h1{font-size:clamp(46px,6vw,88px);margin-bottom:.2em}.phead .lede{color:var(--ink);opacity:.85}
 .phead .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
-@media(max-width:860px){.phead{grid-template-columns:1fr}}
+.phead.act{grid-template-columns:minmax(0,1fr) auto}
+@media(max-width:860px){.phead,.phead.act{grid-template-columns:1fr}}
 
 /* treatments page */
 .chips{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;position:sticky;top:78px;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);transition:top .45s var(--ease)}.chips::-webkit-scrollbar{display:none}
@@ -391,7 +396,7 @@ textarea{min-height:140px;resize:vertical}
 
 <!-- ============ TEAM ============ -->
 <section class="view" id="v-team">
-  <div class="wrap phead" style="grid-template-columns:1fr auto">
+  <div class="wrap phead act">
     <div><h1>Ons <em>team</em></h1><p class="lede">Je behandeling is persoonlijk, dus je wilt weten bij wie je komt. Maak hier kennis met de specialisten van Moekie’s.</p></div>
     <div><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Boek bij je favoriete medewerker</a></div>
   </div>
@@ -403,7 +408,7 @@ textarea{min-height:140px;resize:vertical}
 
 <!-- ============ REVIEWS ============ -->
 <section class="view" id="v-reviews">
-  <div class="wrap phead" style="grid-template-columns:1fr auto">
+  <div class="wrap phead act">
     <div><h1>Reviews</h1><p class="lede">Echte ervaringen van klanten, met hun toestemming. Alle beoordelingen lees je ook op onze Treatwell-pagina.</p></div>
     <div><a class="btn" data-reviews href="https://www.treatwell.nl/" target="_blank" rel="noopener">Alle reviews op Treatwell <svg class="ic"><use href="#i-arrow-up-right"/></svg></a></div>
   </div>
@@ -412,7 +417,7 @@ textarea{min-height:140px;resize:vertical}
 
 <!-- ============ CONTACT ============ -->
 <section class="view" id="v-contact">
-  <div class="wrap phead" style="grid-template-columns:1fr auto">
+  <div class="wrap phead act">
     <div><h1>Contact</h1><p class="lede">Een afspraak maak je het snelst via Treatwell. Voor vragen kun je ons bellen, mailen of het formulier gebruiken.</p></div>
     <div><a class="btn rose" data-book href="https://www.treatwell.nl/" target="_blank" rel="noopener">Maak een afspraak</a></div>
   </div>
@@ -510,9 +515,10 @@ const T=[
  {c:"extra",n:"Verzorgende peeling",d:"Als los moment of als aanvulling op je wax.",i:"Milde peeling van de gekozen zone en een hydraterende afronding.",v:["Voorkomt ingegroeide haartjes","Zachte, frisse huid"],m:20,p:25},
  {c:"extra",n:"Hydraterend masker",d:"Een extra verzorgend moment na je behandeling.",i:"Kalmerend en hydraterend masker op de behandelde zone.",v:["Kalmeert","Voedt de huid"],m:15,p:15}];
 const TEAM=[
- {role:"Eigenaar en waxspecialist"},
- {role:"Huidspecialist intieme verzorging"},
- {role:"Schoonheidsspecialist"}];
+ // Vul per medewerker in; lege velden worden niet getoond. foto = "img/naam.webp"
+ {naam:"",role:"Eigenaar en waxspecialist",foto:"",intro:"",spec:"",erv:""},
+ {naam:"",role:"Huidspecialist intieme verzorging",foto:"",intro:"",spec:"",erv:""},
+ {naam:"",role:"Schoonheidsspecialist",foto:"",intro:"",spec:"",erv:""}];
 // Algemeen waxadvies; laat de salon dit controleren en aanvullen.
 const FAQ=[
  ["Hoe lang moet mijn haar zijn om te waxen?","Ongeveer een halve centimeter is ideaal, zodat de hars het haar goed kan pakken. Heb je net geschoren, wacht dan twee tot drie weken."],
@@ -544,9 +550,10 @@ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retur
 document.querySelectorAll(".cat").forEach(c=>spy.observe(c));
 let pendingCat=null;document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a)pendingCat=a.dataset.go});
 
-const portrait=()=>`<div class="portrait"><div>${ic("flower-lotus")}Portretfoto volgt</div></div>`;
-$("people").innerHTML=TEAM.map(p=>`<article class="person">${portrait(p)}<div><h3 class="tbd">Naam medewerker</h3><p class="role">${esc(p.role)}</p></div><p class="tbd" style="margin:0">Korte persoonlijke introductie: wie ze is en waarom ze van dit vak houdt.</p><dl><dt>Specialisaties</dt><dd class="tbd">Nog in te vullen</dd><dt>Ervaring en opleidingen</dt><dd class="tbd">Nog in te vullen</dd></dl></article>`).join("");
-$("teamMini").innerHTML=TEAM.slice(0,2).map(p=>`<article class="person">${portrait(p)}<div><h3 class="tbd" style="font-size:22px">Naam medewerker</h3><p class="role" style="font-size:15px">${esc(p.role)}</p></div></article>`).join("");
+const portrait=p=>`<div class="portrait">${p.foto?`<img src="${esc(p.foto)}" alt="${esc(p.naam||p.role)}" loading="lazy">`:`<div>${ic("flower-lotus")}Foto volgt</div>`}</div>`;
+const who=p=>p.naam?`<h3>${esc(p.naam)}</h3><p class="role">${esc(p.role)}</p>`:`<h3>${esc(p.role)}</h3>`;
+$("people").innerHTML=TEAM.map(p=>`<article class="person">${portrait(p)}<div class="pb">${who(p)}${p.intro?`<p class="intro">${esc(p.intro)}</p>`:""}${p.spec||p.erv?`<dl>${p.spec?`<dt>Specialisaties</dt><dd>${esc(p.spec)}</dd>`:""}${p.erv?`<dt>Ervaring en opleidingen</dt><dd>${esc(p.erv)}</dd>`:""}</dl>`:""}<a class="link" data-book href="${esc(C.treatwell)}" target="_blank" rel="noopener">Boek bij ${esc(p.naam||"deze specialist")} ${ic("arrow-up-right")}</a></div></article>`).join("");
+$("teamMini").innerHTML=TEAM.slice(0,2).map(p=>`<article class="person">${portrait(p)}<div class="pb">${who(p)}</div></article>`).join("");
 
 const stars=n=>`<div class="stars" aria-label="${n} van 5 sterren">${ic("star").repeat(n)}</div>`;
 document.querySelectorAll(".revs-slot").forEach(el=>{el.innerHTML=REVIEWS.length
